@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' data:; font-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Bikin CV: Pembuat CV ATS Gratis, PDF Rapi</title>
+<meta name="description" content="Buat CV profesional dan ramah ATS dalam beberapa menit. 5 template, judul Indonesia/Inggris, tips & contoh kalimat, pemeriksa CV, unduh PDF teks asli. Gratis, tanpa akun, data hanya di perangkatmu.">
+<meta name="theme-color" content="#f4f6fb">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="ikon/ikon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikon/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bikin CV">
+<link rel="preload" href="font/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script src="js/tema.js"></script>
+</head>
+<body data-tab="isi">
+<a class="selip" href="#edit">Langsung ke isian</a>
+<header class="atas">
+  <a class="merek" href="./" aria-label="Bikin CV"><img src="ikon/ikon.svg" alt="" width="32" height="32"><span>Bikin CV</span></a>
+  <button type="button" class="pilih-cv" id="tblCV" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5"/></svg><span class="tengah"><small>CV saya</small><b id="namaCV">CV saya</b></span><svg class="i panah" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+  <span class="status-simpan" id="statusSimpan" role="status">Tersimpan</span>
+  <button type="button" class="btn ikon polos" id="tblTema" aria-label="Ganti tema"></button>
+  <button type="button" class="btn utama" id="tblPDF"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span class="lbl-tbl"><span class="lbl-panjang">Unduh </span>PDF</span></button>
+</header>
+<div class="kerja">
+  <div class="panel">
+    <nav class="tab" id="tabs" aria-label="Bagian editor">
+      <button type="button" data-tab="isi" aria-selected="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><span>Isi</span></button>
+      <button type="button" data-tab="desain" aria-selected="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.8 0-1 .8-1.6 1.8-1.6H17a4 4 0 0 0 4-4C21 6.5 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg><span>Desain</span></button>
+      <button type="button" data-tab="periksa" aria-selected="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17"/></svg><span>Periksa</span></button>
+      <button type="button" data-tab="lihat" aria-selected="false" class="hanya-hp"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>Pratinjau <small id="tabLihatN">1</small></span></button>
+    </nav>
+    <div id="edit" class="edit" tabindex="-1"></div>
+  </div>
+  <section class="lihat" aria-label="Pratinjau CV">
+    <div class="alat-lihat">
+      <span class="info-hal" id="infoHal">Memuat…</span>
+      <div class="zoom" role="group" aria-label="Perbesaran">
+        <button type="button" class="btn ikon polos" id="zoomKecil" aria-label="Perkecil"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" class="btn polos nilai-zoom" id="zoomPas" title="Pas lebar"><span id="nilaiZoom">Pas</span></button>
+        <button type="button" class="btn ikon polos" id="zoomBesar" aria-label="Perbesar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      </div>
+    </div>
+    <div class="halaman pas" id="halaman"><div class="memuat"><span class="putar"></span>Memuat font…</div></div>
+  </section>
+</div>
+<noscript><p class="noscript">Bikin CV butuh JavaScript untuk berjalan.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
