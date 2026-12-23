@@ -1,5 +1,5 @@
 // Service worker: Bikin CV tetap jalan tanpa internet.
-const VERSI = '4925e4c1f0';
+const VERSI = '08f223a72d';
 const INTI = 'cv-inti-' + VERSI;
 const FILE = [
   './', 'index.html', 'css/app.css', 'manifest.webmanifest', 'font/jakarta-latin.woff2', 'font/jakarta-latin-ext.woff2',

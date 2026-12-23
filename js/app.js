@@ -94,7 +94,8 @@ function seksiHTML(s) {
 // ---------- Panel: Isi ----------
 function panelIsi(el) {
   el.innerHTML = `<div class="isi-form">${['pribadi', ...cv().urutan].map(seksiHTML).join('')}
-    <p class="kecil redup catatan">${ikon('perisai')}Semua isian tersimpan otomatis di perangkat ini saja.</p></div>`;
+    <p class="kecil redup catatan">${ikon('perisai')}Semua isian tersimpan otomatis di perangkat ini saja.</p>
+    <p class="kecil redup pembuat">Dibuat oleh <a href="https://audhyno.vercel.app" target="_blank" rel="noopener">Dude Audhyno Danarto</a></p></div>`;
 }
 function gambarSeksi(s) {
   const lama = $(`#edit .seksi[data-s="${s}"]`);
